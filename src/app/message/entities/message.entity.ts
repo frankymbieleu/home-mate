@@ -19,7 +19,4 @@ export class Message {
 
   @Column({ default: () => 'CURRENT_TIMESTAMP' })
   sentAt: Date;
-
-  @Column({ nullable: true })
-  readAt: Date | null; // Null si le message n'est pas encore lu
 }

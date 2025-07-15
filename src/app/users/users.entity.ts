@@ -24,6 +24,9 @@ export class User extends AbstractEntity {
 
   @Column()
   phoneNumber: string;
+  
+  @Column()
+  password: string;
 
   @Column({ default: 'tenant' }) // 'tenant' or 'landlord'
   role: string;

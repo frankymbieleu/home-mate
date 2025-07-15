@@ -15,13 +15,13 @@ export class AuthService {
   ) {}
 
   async signUp(email: string, password: string) {
-    const users = await this.usersService.find(email);
+    /*const users = await this.usersService.find(email);
     if (users.length) {
       throw new BadRequestException('Email in use');
     }
     const hashPassword = await this.hashPassword(password);
     const user = await this.usersService.create(email, hashPassword);
-    return await this.authenticateUser(user.id);
+    return await this.authenticateUser(user.id);*/
   }
 
   async signIn(email: string, password: string) {

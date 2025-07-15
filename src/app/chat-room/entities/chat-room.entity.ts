@@ -9,7 +9,7 @@ export class ChatRoom {
   id: number;
 
   @Column({ nullable: true })
-  name: string; // Nom du chat (ex. : "Groupe Locataires" ou "Discussion privée")
+  name: string; 
 
   @ManyToMany(() => User, (user) => user.chatRooms)
   @JoinTable()
